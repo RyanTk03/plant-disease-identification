@@ -1,0 +1,76 @@
+{
+  "nom": "MobileNetV2 + photos réelles",
+  "framework": "TensorFlow 2.22.1 / Keras 3.16.0",
+  "architecture": "MobileNetV2 pré-entraîné sur ImageNet, moyenne globale, abandon (30 %), couche dense softmax à 10 sorties",
+  "parametres": 2270794,
+  "taille_entree": [
+    160,
+    160,
+    3
+  ],
+  "normalisation": "pixels / 127,5 - 1, soit des valeurs dans [-1, 1]",
+  "couche_gradcam": "out_relu",
+  "seuil_confiance": 0.8,
+  "classes": [
+    {
+      "id": "tache_bacterienne",
+      "nom": "Tache bactérienne"
+    },
+    {
+      "id": "alternariose",
+      "nom": "Alternariose (brûlure alternarienne)"
+    },
+    {
+      "id": "mildiou",
+      "nom": "Mildiou"
+    },
+    {
+      "id": "cladosporiose",
+      "nom": "Cladosporiose (moisissure des feuilles)"
+    },
+    {
+      "id": "septoriose",
+      "nom": "Septoriose"
+    },
+    {
+      "id": "acariens",
+      "nom": "Acariens (tétranyque tisserand)"
+    },
+    {
+      "id": "corynesporiose",
+      "nom": "Corynesporiose (taches cibles)"
+    },
+    {
+      "id": "virus_enroulement",
+      "nom": "Virus de l'enroulement jaune (TYLCV)"
+    },
+    {
+      "id": "virus_mosaique",
+      "nom": "Virus de la mosaïque"
+    },
+    {
+      "id": "saine",
+      "nom": "Feuille saine"
+    }
+  ],
+  "metriques": {
+    "test_laboratoire": {
+      "base": "PlantVillage",
+      "images": 2761,
+      "exactitude": 0.946,
+      "precision": 0.9395,
+      "rappel": 0.9287,
+      "f1": 0.9323,
+      "top3": 0.9906
+    },
+    "test_photos_reelles": {
+      "base": "PlantDoc",
+      "images": 69,
+      "exactitude": 0.5217,
+      "precision": 0.6261,
+      "rappel": 0.5126,
+      "f1": 0.5277,
+      "top3": 0.7826
+    }
+  }
+}
