@@ -1,0 +1,12 @@
+﻿,precision,recall,f1-score,support
+Tache bactérienne,0.5,0.778,0.609,9.0
+Alternariose (brûlure alternarienne),0.4,0.444,0.421,9.0
+Mildiou,0.538,0.7,0.609,10.0
+Cladosporiose (moisissure des feuilles),0.154,0.333,0.211,6.0
+Septoriose,1.0,0.545,0.706,11.0
+Virus de l'enroulement jaune (TYLCV),1.0,0.5,0.667,6.0
+Virus de la mosaïque,0.75,0.3,0.429,10.0
+Feuille saine,0.667,0.5,0.571,8.0
+accuracy,0.522,0.522,0.522,0.522
+macro avg,0.626,0.513,0.528,69.0
+weighted avg,0.641,0.522,0.54,69.0
