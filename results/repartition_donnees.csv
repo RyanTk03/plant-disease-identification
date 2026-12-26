@@ -1,0 +1,13 @@
+﻿base,PlantDoc,PlantDoc,PlantDoc,PlantVillage,PlantVillage,PlantVillage
+jeu,entrainement,test,validation,entrainement,test,validation
+classe,,,,,,
+Acariens (tétranyque tisserand),2,0,0,1172,252,252
+Alternariose (brûlure alternarienne),67,9,12,697,152,151
+Cladosporiose (moisissure des feuilles),72,6,13,664,144,144
+Corynesporiose (taches cibles),0,0,0,979,218,207
+Feuille saine,47,8,8,1112,240,239
+Mildiou,84,10,15,1333,290,286
+Septoriose,117,11,21,1238,269,264
+Tache bactérienne,85,9,15,1488,323,316
+Virus de l'enroulement jaune (TYLCV),60,6,9,3731,812,814
+Virus de la mosaïque,37,10,7,252,61,60
