@@ -1,0 +1,28 @@
+# Python 3.11, 3.12 ou 3.13 (toutes les dépendances du projet)
+
+# Modèle : versions utilisées pour l'entraînement
+tensorflow==2.22.1
+keras==3.16.0
+numpy>=1.26
+pillow>=11.0
+
+# API
+fastapi>=0.115
+uvicorn[standard]>=0.32
+python-multipart>=0.0.18
+
+# Interface
+streamlit>=1.50
+requests>=2.32
+pandas>=2.2
+altair>=5.4
+reportlab>=4.2
+
+# Tests
+pytest>=8.0
+httpx>=0.27
+
+# Notebook d'entraînement
+scikit-learn>=1.5
+matplotlib>=3.9
+jupyter>=1.1
