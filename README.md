@@ -319,6 +319,6 @@ Vérifier les révisions et les arborescences des bases dans le notebook avant e
 
 ## 🎬 Démonstration vidéo
 
-[▶ Regarder la démonstration complète de TomateScan](./demo.mp4)
+https://github.com/user-attachments/assets/c5ee5ddf-bceb-4fe8-a475-54203b1187d5
 
 La vidéo présente la prédiction, les cartes Grad-CAM, les recommandations, l'export PDF et la gestion des erreurs.
