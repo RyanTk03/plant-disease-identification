@@ -8,3 +8,10 @@ wheels/
 
 # Virtual environments
 .venv
+
+*.db
+*.db-wal
+*.db-shm
+.env
+.env.*
+.pytest_cache/
