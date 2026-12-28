@@ -1,4 +1,4 @@
-﻿# 🌿 TomateScan — Identification des maladies de la tomate
+# 🌿 TomateScan — Identification des maladies de la tomate
 
 **Projet intégrateur Deep Learning · Master SDIA · ENSET Mohammedia · 2026–2027**  
 **Sujet 6 :** Reconnaissance de maladies végétales · **Encadrante :** Pr. Asmae Ouhmida
@@ -9,6 +9,10 @@
 ![FastAPI](https://img.shields.io/badge/FastAPI-API-009688?logo=fastapi&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-interface-FF4B4B?logo=streamlit&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-historique-003B57?logo=sqlite&logoColor=white)
+
+## 🎬 Démonstration vidéo
+
+https://github.com/user-attachments/assets/6385b4db-fe5d-4a17-9dd1-9c563bcc5e4e
 
 ## Sommaire
 
@@ -316,9 +320,3 @@ Vérifier les révisions et les arborescences des bases dans le notebook avant e
 ## Validation technique
 22/22 tests API réussis sous Windows, Python 3.13.14, en 74,70 secondes.
 
-
-## 🎬 Démonstration vidéo
-
-https://github.com/user-attachments/assets/c5ee5ddf-bceb-4fe8-a475-54203b1187d5
-
-La vidéo présente la prédiction, les cartes Grad-CAM, les recommandations, l'export PDF et la gestion des erreurs.
