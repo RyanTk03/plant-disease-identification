@@ -316,3 +316,9 @@ Vérifier les révisions et les arborescences des bases dans le notebook avant e
 ## Validation technique
 22/22 tests API réussis sous Windows, Python 3.13.14, en 74,70 secondes.
 
+
+## 🎬 Démonstration vidéo
+
+[▶ Regarder la démonstration complète de TomateScan](./demo.mp4)
+
+La vidéo présente la prédiction, les cartes Grad-CAM, les recommandations, l'export PDF et la gestion des erreurs.
